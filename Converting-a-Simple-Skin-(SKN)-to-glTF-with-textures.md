@@ -10,7 +10,7 @@ You will also need to specify the textures to use for the materials using the `-
 
 Example usage:
 
-`lol2gltf --simple-skin "aatrox.skn" -o "aatrox.glb" --material-names Body Wings Sword --texture-paths "aatrox_base_tx_cm.dds" "aatrox_wings_tx_cm.dds" "aatrox_base_sword_tx_cm.dds"`
+`lol2gltf convert-simple-skin --simple-skin "aatrox.skn" -o "aatrox.glb" --material-names Body Wings Sword --texture-paths "aatrox_base_tx_cm.dds" "aatrox_wings_tx_cm.dds" "aatrox_base_sword_tx_cm.dds"`
 
 This will assign the textures to the material as such:
 
