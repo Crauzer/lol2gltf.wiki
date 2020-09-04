@@ -10,6 +10,6 @@ If both arguments are provided then lol2gltf will always prefer to use `--animat
 
 Example usage with textures and animations:
 
-`lol2gltf convert-skinned-model --simple-skin "aatrox.skn" --skeleton -o "aatrox.glb" --material-names Body Wings Sword --texture-paths "aatrox_base_tx_cm.dds" "aatrox_wings_tx_cm.dds" "aatrox_base_sword_tx_cm.dds" --animations-folder "aatrox_animations"`
+`lol2gltf convert-skinned-model --simple-skin "aatrox.skn" --skeleton "aatrox.skl" -o "aatrox.glb" --material-names Body Wings Sword --texture-paths "aatrox_base_tx_cm.dds" "aatrox_wings_tx_cm.dds" "aatrox_base_sword_tx_cm.dds" --animations-folder "aatrox_animations"`
 
-`lol2gltf convert-skinned-model --simple-skin "aatrox.skn" --skeleton -o "aatrox.glb" --material-names Body Wings Sword --texture-paths "aatrox_base_tx_cm.dds" "aatrox_wings_tx_cm.dds" "aatrox_base_sword_tx_cm.dds" --animations "aatrox_animations/aatrox_attack1.anm" "aatrox_animations/aatrox_attack3.anm"`
+`lol2gltf convert-skinned-model --simple-skin "aatrox.skn" --skeleton "aatrox.skl" -o "aatrox.glb" --material-names Body Wings Sword --texture-paths "aatrox_base_tx_cm.dds" "aatrox_wings_tx_cm.dds" "aatrox_base_sword_tx_cm.dds" --animations "aatrox_animations/aatrox_attack1.anm" "aatrox_animations/aatrox_attack3.anm"`
