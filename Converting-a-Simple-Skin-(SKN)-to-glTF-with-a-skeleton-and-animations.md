@@ -1,4 +1,4 @@
-For this you will need to use the `convert-skinned-model` command.
+For this you will need to use the `skn2gltf-rigged` command.
 
 To specify a skeleton which you want to use, use the `--skeleton` parameter.
 
@@ -10,6 +10,6 @@ If both arguments are provided then lol2gltf will always prefer to use `--animat
 
 Example usage with textures and animations:
 
-`lol2gltf convert-skinned-model --simple-skin "aatrox.skn" --skeleton "aatrox.skl" -o "aatrox.glb" --material-names Body Wings Sword --texture-paths "aatrox_base_tx_cm.dds" "aatrox_wings_tx_cm.dds" "aatrox_base_sword_tx_cm.dds" --animations-folder "aatrox_animations"`
+`lol2gltf skn2gltf-rigged --skn "aatrox.skn" --skeleton "aatrox.skl" -o "aatrox.glb" --material-textures "Body:aatrox_base_tx_cm.dds" "Wings:aatrox_wings_tx_cm.dds" "Sword:aatrox_base_sword_tx_cm.dds" --animations-folder "aatrox_animations"`
 
-`lol2gltf convert-skinned-model --simple-skin "aatrox.skn" --skeleton "aatrox.skl" -o "aatrox.glb" --material-names Body Wings Sword --texture-paths "aatrox_base_tx_cm.dds" "aatrox_wings_tx_cm.dds" "aatrox_base_sword_tx_cm.dds" --animations "aatrox_animations/aatrox_attack1.anm" "aatrox_animations/aatrox_attack3.anm"`
+`lol2gltf skn2gltf-rigged --skn "aatrox.skn" --skeleton "aatrox.skl" -o "aatrox.glb" --material-textures "Body:aatrox_base_tx_cm.dds" "Wings:aatrox_wings_tx_cm.dds" "Sword:aatrox_base_sword_tx_cm.dds" --animations "aatrox_animations/aatrox_attack1.anm" "aatrox_animations/aatrox_attack3.anm"`
