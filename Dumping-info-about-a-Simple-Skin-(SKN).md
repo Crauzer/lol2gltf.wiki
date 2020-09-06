@@ -1,4 +1,4 @@
-To dump all information about a given SKN file you can use the `dump-simple-skin` command.
+To dump all information about a given SKN file you can use the `dump-skn` command.
 
 Example usage:
 
