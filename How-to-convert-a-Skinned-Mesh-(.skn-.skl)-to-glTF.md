@@ -1,5 +1,3 @@
-# How to convert a Skinned Mesh (.skn/.skl) to glTF
-
 Go to the `Skinned Mesh to glTF` page in the program. There you can select the simple skin (.skn) file along with its skeleton (.skl) file.
 
 lol2gltf lets you export just the simple skin as a glTF file but you can also import the skeleton to make the mesh rigged.
